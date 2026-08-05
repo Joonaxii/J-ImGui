@@ -34,3 +34,5 @@ list(APPEND IMGUI_SOURCES ${IMGUI_SRC})
 
 add_library(ImGUI STATIC ${IMGUI_SOURCES})
 target_link_libraries(ImGUI glfw)
+
+target_include_directories(ImGUI PUBLIC "")
